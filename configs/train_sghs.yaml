@@ -1,0 +1,27 @@
+# 基本路径
+train_root: "train"              # 你的训练数据根目录
+output_dir: "checkpoints"        # 模型保存目录
+
+# 分辨率
+resolution_h: 512
+resolution_w: 1024
+
+# batch & 数据
+batch_size: 4
+num_workers: 4
+
+# 预训练模型
+pretrained_model_name_or_path: "runwayml/stable-diffusion-inpainting"
+revision: null
+identifier: "<A>"                # 和 prompt 中用的一致
+
+# 训练超参
+num_train_steps: 1000
+log_every: 10
+save_every: 200
+lr_unet: 2.0e-4
+lr_text: 4.0e-5
+
+# EGA 相关
+use_ega: true
+ega_weight: 0.2
